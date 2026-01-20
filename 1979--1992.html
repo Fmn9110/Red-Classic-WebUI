@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>红色经典</title>
+		<link href="css/return_top.css" rel="stylesheet" />
+		<script>
+			function displayDate() {
+				var today = new Date();
+				var date = today.getFullYear() + '-' + (today.getMonth() + 1) + '-' + today.getDate();
+				var time = today.getHours() + ':' + today.getMinutes() + ':' + today.getSeconds();
+				document.getElementById("date").innerHTML = "今天的日期是：" + date + ",时间：" + time;
+			}
+			setInterval(displayDate, 1000);
+		</script>
+		<link rel="stylesheet" href="css/logan.css">
+		<style>
+			body {
+				background: url("img/4.jpg");
+				background-attachment: fixed;
+				background-position: center;
+				background-size: cover;
+			}
+		</style>
+	</head>
+	<body onload="displayDate()">
+		<div class="contain">
+			<img src="img/3.jpg" alt="红色经典" class="main-image">
+			<div class="date-container" id="date"></div>
+			<div class="search-container">
+				<form action="" class="search-bar">
+					<label>站内搜索：</label>
+					<input name="search" type="search" pattern=".*\s.*" required>
+					<button class="search-btn" type="submit"></button>
+				</form>
+			</div>
+			<ul>
+				<li><a href="mainSY.html">首页</a></li>
+				<li><a>中国革命起点</a>
+					<ul>
+						<li><a href="wuchang.html">武昌起义</a></li>
+					</ul>
+				</li>
+				<li><a>思想启蒙与文化革新</a>
+					<ul>
+						<li><a href="wenhua.html">新文化运动</a></li>
+						<li><a href="daibiao.html">代表人物</a></li>
+					</ul>
+				</li>
+				<li><a>中国共产党与领袖人物</a>
+					<ul>
+						<li><a href="gongchandang.html">中国共产党</a></li>
+						<li><a href="shengping.html">毛泽东生平</a></li>
+						<li><a href="daibiaoYX.html">代表人物</a></li>
+					</ul>
+				</li>
+				<li><a>纪念与传承</a>
+					<ul>
+						<li><a href="jinian.html">纪念馆</a></li>
+						<li><a href="zuobiao.html">革命地标</a></li>
+					</ul>
+				</li>
+			</ul>
+			<br /> <br />
+			<div class="content-box">
+				<link rel="stylesheet" href="css/wenhua.css">
+				<div class="scroll-content" id="scrollContent">
+					<h3 align="middle">三、从国家银行过渡到中央银行体制（1979--1992年）</h3>
+
+					　　<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+						　1979年1月，为了加强对农村经济的扶植，恢复了中国农业银行。同年3月，适应对外开放和国际金融业务发展的新形势，改革了中国银行的体制，中国银行成为国家指定的外汇专业银行；同时设立了国家外汇管理局。以后，又恢复了国内保险业务，重新建立中国人民保险公司；各地还相继组建了信托投资公司和城市信用合作社，出现了金融机构多元化和金融业务多样化的局面。
+					</p>
+
+					　　<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+						　　日益发展的经济和金融机构的增加，迫切需要加强金融业的统一管理和综合协调，由中国人民银行来专门承担中央银行职责，成为完善金融体制、更好发展金融业的紧迫议题。1982年7月，国务院批转中国人民银行的报告，进一步强调“中国人民银行是我国的中央银行，是国务院领导下统一管理全国金融的国家机关”，以此为起点开始了组建专门的中央银行体制的准备工作。
+					</p>
+
+					　　<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+						1983年9月17日，国务院作出决定，由中国人民银行专门行使中央银行的职能，并具体规定了人民银行的10项职责。从1984年1月1日起，中国人民银行开始专门行使中央银行的职能，集中力量研究和实施全国金融的宏观决策，加强信贷总量的控制和金融机构的资金调节，以保持货币稳定；同时新设中国工商银行，人民银行过去承担的工商信贷和储蓄业务由中国工商银行专业经营；人民银行分支行的业务实行垂直领导；设立中国人民银行理事会，作为协调决策机构；建立存款准备金制度和中央银行对专业银行的贷款制度，初步确定了中央银行制度的基本框架。
+					</p>
+					<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+						人民银行在专门行使中央银行职能的初期，随着全国经济体制改革深化和经济高速发展，为适应多种金融机构，多种融资渠道和多种信用工具不断涌现的需要，中国人民银行不断改革机制，搞活金融，发展金融市场，促进金融制度创新。中国人民银行努力探索和改进宏观调控的手段和方式，在改进计划调控手段的基础上，逐步运用利率、存款准备金率、中央银行贷款等手段来控制信贷和货币的供给，以求达到“宏观管住、微观搞活、稳中求活”的效果，在制止“信贷膨胀”、“经济过热”、促进经济结构调整的过程中，初步培育了运用货币政策调节经济的能力。
+					</p>
+
+				</div>
+			</div>
+		</div>
+		<button onclick="topFunction()" id="myBtn" title="回顶部">返回顶部</button>
+		<script src="js/return_top.js"></script>
+		<p align="middle" style="font-size: 20px;">copyright &copy 碱基互补配队 </p>
+	</body>
+</html>

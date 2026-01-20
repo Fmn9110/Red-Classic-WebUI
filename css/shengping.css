@@ -1,0 +1,47 @@
+.right-container {
+	width: 100%;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: center;
+	margin: 0 auto;
+
+}
+
+.bio-container,
+.image-container {
+	box-sizing: border-box;
+	margin-bottom: 20px;
+	padding: 10px;
+	background-color: rgba(255, 255, 255, 0.3);
+	border: 0px solid #ddd;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.bio-container {
+	width: calc(80% - 10px);
+
+}
+
+
+
+.scrollable-bio {
+	height: 800px;
+	overflow-y: auto;
+}
+
+.responsive-image {
+	width: 100%;
+	height: auto;
+}
+
+.bio-container,
+.image-container {
+	min-height: 200px;
+	font-size: 26px;
+}
+
+.image-box {
+	width: 340px;
+	display: flex;
+	justify-content: space-between;
+}

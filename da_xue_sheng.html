@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>红色经典</title>
+		<link href="css/return_top.css"  rel="stylesheet"/>
+		<link rel="stylesheet" href="css/logan.css">
+		<script>
+			function displayDate() {
+				var today = new Date();
+				var date = today.getFullYear() + '-' + (today.getMonth() + 1) + '-' + today.getDate();
+				var time = today.getHours() + ':' + today.getMinutes() + ':' + today.getSeconds();
+				document.getElementById("date").innerHTML = "今天的日期是：" + date + ",时间：" + time;
+			}
+			setInterval(displayDate, 1000);
+		</script>
+		<style>
+			body {
+				background: url("img/4.jpg");
+				background-attachment: fixed;
+				background-position: center;
+				background-size: cover;
+			}
+		</style>
+
+	</head>
+	<body onload="displayDate()">
+		<div class="contain">
+			<img src="img/3.jpg" alt="红色经典" class="main-image">
+			<div class="date-container" id="date"></div>
+			<div class="search-container">
+				<form action="" class="search-bar">
+					<label>站内搜索：</label>
+					<input name="search" type="search" pattern=".*\s.*" required>
+					<button class="search-btn" type="submit"></button>
+				</form>
+			</div>
+			<div id="nav">
+				<ul>
+					<li><a href="mainSY.html">首页</a></li>
+					<li><a>中国革命起点</a>
+						<ul>
+							<li><a href="wuchang.html">武昌起义</a></li>
+						</ul>
+					</li>
+					<li><a>思想启蒙与文化革新</a>
+						<ul>
+							<li><a href="wenhua.html">新文化运动</a></li>
+							<li><a href="daibiao.html">代表人物</a></li>
+						</ul>
+					</li>
+					<li><a>中国共产党与领袖人物</a>
+						<ul>
+							<li><a href="gongchandang.html">中国共产党</a></li>
+							<li><a href="shengping.html">毛泽东生平</a></li>
+							<li><a href="daibiaoYX.html">代表人物</a></li>
+						</ul>
+					</li>
+					<li><a>纪念与传承</a>
+						<ul>
+							<li><a href="jinian.html">纪念馆</a></li>
+							<li><a href="zuobiao.html">革命地标</a></li>
+						</ul>
+					</li>
+				</ul>
+
+
+				<div class="content-box">
+					<link rel="stylesheet" href="css/gongchandang.css">
+					<div class="scroll-content" id="scrollContent">
+						<p><br />1. 追求知识与创新：努力学习各种知识和技能，保持对新事物的好奇心和探索精神。积极参与创新实践，为社会的发展贡献自己的智慧和才能。</p><br />
+
+						<p>2. 培养积极的价值观：树立正确的人生观、世界观和价值观，注重道德修养和社会责任感。以诚实、友善、宽容和合作的态度对待他人，共同营造和谐社会。</p><br />
+
+						<p>3. 关注社会问题：关心社会的发展和问题，积极参与公益活动，为改善社会环境和帮助他人贡献自己的力量。关注环境保护、扶贫助困、教育公平等社会议题，积极发声并付诸行动。</p><br />
+
+
+						<p> 4. 培养领导力和团队合作精神：在团队中展现出领导能力，带领团队共同进步。同时，也要学会与他人合作，充分发挥每个人的优势，实现共同目标。</p><br />
+
+						<p>5. 拥抱多元文化：尊重和欣赏不同文化的差异，培养跨文化交流的能力。通过多元文化的交流与融合，促进社会的和谐与进步。</p><br />
+
+						<p>6. 保持身心健康：注重身体健康，养成良好的生活习惯和运动习惯。同时，也要关注心理健康，学会应对压力和情绪管理，保持积极的心态。</p><br />
+
+						<p>7. 勇于挑战和冒险：不畏惧困难和失败，勇于尝试新的事物和挑战自己的极限。在挑战中不断成长和进步，成为更好的自己。</p>
+					</div>
+				</div>
+			</div>
+			<button onclick="topFunction()" id="myBtn" title="回顶部">返回顶部</button>
+			 <script src="js/return_top.js"></script>
+			<p align="middle" style="font-size: 20px;">copyright &copy 碱基互补配队 </p>
+	</body>
+</html>

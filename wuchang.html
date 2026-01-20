@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>红色经典</title>
+		<link href="css/return_top.css"  rel="stylesheet"/>
+		<script>
+			function displayDate() {
+				var today = new Date();
+				var date = today.getFullYear() + '-' + (today.getMonth() + 1) + '-' + today.getDate();
+				var time = today.getHours() + ':' + today.getMinutes() + ':' + today.getSeconds();
+				document.getElementById("date").innerHTML = "今天的日期是：" + date + ",时间：" + time;
+			}
+			setInterval(displayDate, 1000);
+		</script>
+		<link rel="stylesheet" href="css/logan.css">
+		<style>
+			body {
+				background: url("img/4.jpg");
+				background-attachment: fixed;
+				background-position: center;
+				background-size: cover;
+			}
+		</style>
+	</head>
+	<body onload="displayDate()">
+		<div class="contain">
+			<img src="img/3.jpg" alt="红色经典" class="main-image">
+			<div class="date-container" id="date"></div>
+			<div class="search-container">
+				<form action="" class="search-bar">
+					<label>站内搜索：</label>
+					<input name="search" type="search" pattern=".*\s.*" required>
+					<button class="search-btn" type="submit"></button>
+				</form>
+			</div>
+			<ul>
+				<li><a href="mainSY.html">首页</a></li>
+				<li><a>中国革命起点</a>
+					<ul>
+						<li><a href="wuchang.html">武昌起义</a></li>
+					</ul>
+				</li>
+				<li><a>思想启蒙与文化革新</a>
+					<ul>
+						<li><a href="wenhua.html">新文化运动</a></li>
+						<li><a href="daibiao.html">代表人物</a></li>
+					</ul>
+				</li>
+				<li><a>中国共产党与领袖人物</a>
+					<ul>
+						<li><a href="gongchandang.html">中国共产党</a></li>
+						<li><a href="shengping.html">毛泽东生平</a></li>
+						<li><a href="daibiaoYX.html">代表人物</a></li>
+					</ul>
+				</li>
+				<li><a>纪念与传承</a>
+					<ul>
+						<li><a href="jinian.html">纪念馆</a></li>
+						<li><a href="zuobiao.html">革命地标</a></li>
+					</ul>
+				</li>
+			</ul>
+			<br /> <br />
+			<div class="image-text-box">
+				<img src="img/QY.jpg" alt="人物" class="custom-image">
+				<img src="img/QY2.jpg" alt="人物" class="custom-image">
+			</div>
+			<div class="content-box">
+				<link rel="stylesheet" href="css/wenhua.css">
+				<div class="scroll-content" id="scrollContent">
+					<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;武昌起义，又称武汉首义，是指1911年10月10日（农历辛亥年八月十九）在湖北武昌发生的一场旨在推翻清朝统治的武装暴动，也是辛亥革命的开端。
+					</p>
+					<p> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1911年4月黄花岗起义失败后，以文学社和共进会为主的革命党人决定把目标转向长江流域，准备在以武汉为中心的两湖地区发动一次新的武装起义。
+					</p>
+					<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;1911年6月保路运动爆发，辛亥首义于四川，9月四川荣县宣布独立光复，通过革命党人的努力，终于在1911年（清宣统三年）10月10日成功地发动了具有划时代意义武昌起义。起义的胜利，逐步使清朝走向灭亡，并建立起亚洲第一个民主共和国——中华民国，是亚洲和中国走向民主共和的开端，在中国历史中具有里程碑意义。
+					</p>
+					<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;武昌起义军事总指挥为蒋翊武，参谋长为孙武，总理为刘公。起义军掌控武汉三镇后，湖北军政府成立，黎元洪被推举为都督，改国号为中华民国，并号召各省民众起义响应辛亥革命。武汉辛亥革命军政府旧址现为辛亥革命武昌起义纪念馆。
+					</p> <br />
+					<h3>名家点评:</h2>
+						<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;“辛亥革命，已由和平的资本民主运动进步到革命的资本民主运动，更是中国历史上封建帝制变化到资本民主之剧烈的开始表现……辛亥革命本身的性质，是资产阶级的民主革命，而非民族革命，更非其他阶级的革命”。<br />
+						<p style="text-align:right;">——《资产阶级的革命与革命的资产阶级》，1923年《向导》第22期</p>
+						<br /><br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;“中国反帝反封建的资产阶级民主革命，正规地说起来，是从孙中山先生开始的，已经五十多年了……有它胜利的地方，也有它失败的地方。你们看，辛亥革命把皇帝赶跑，这不是胜利了吗?说它失败，是说辛亥革命只把一个皇帝赶跑，中国仍旧在帝国主义和封建主义的压迫之下，反帝反封建的革命任务并没有完成。”<br />
+						<p style="text-align:right;">——《毛泽东选集》，第二卷，人民出版社1991年版 </p>
+
+				</div>
+			</div>
+		</div>
+		<button onclick="topFunction()" id="myBtn" title="回顶部">返回顶部</button>
+		 <script src="js/return_top.js"></script>
+		<p align="middle" style="font-size: 20px;">copyright &copy 碱基互补配队 </p>
+	</body>
+</html>

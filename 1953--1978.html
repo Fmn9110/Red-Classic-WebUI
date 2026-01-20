@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>红色经典</title>
+		<link href="css/return_top.css" rel="stylesheet" />
+		<script>
+			function displayDate() {
+				var today = new Date();
+				var date = today.getFullYear() + '-' + (today.getMonth() + 1) + '-' + today.getDate();
+				var time = today.getHours() + ':' + today.getMinutes() + ':' + today.getSeconds();
+				document.getElementById("date").innerHTML = "今天的日期是：" + date + ",时间：" + time;
+			}
+			setInterval(displayDate, 1000);
+		</script>
+		<link rel="stylesheet" href="css/logan.css">
+		<style>
+			body {
+				background: url("img/4.jpg");
+				background-attachment: fixed;
+				background-position: center;
+				background-size: cover;
+			}
+		</style>
+	</head>
+	<body onload="displayDate()">
+		<div class="contain">
+			<img src="img/3.jpg" alt="红色经典" class="main-image">
+			<div class="date-container" id="date"></div>
+			<div class="search-container">
+				<form action="" class="search-bar">
+					<label>站内搜索：</label>
+					<input name="search" type="search" pattern=".*\s.*" required>
+					<button class="search-btn" type="submit"></button>
+				</form>
+			</div>
+			<ul>
+				<li><a href="mainSY.html">首页</a></li>
+				<li><a>中国革命起点</a>
+					<ul>
+						<li><a href="wuchang.html">武昌起义</a></li>
+					</ul>
+				</li>
+				<li><a>思想启蒙与文化革新</a>
+					<ul>
+						<li><a href="wenhua.html">新文化运动</a></li>
+						<li><a href="daibiao.html">代表人物</a></li>
+					</ul>
+				</li>
+				<li><a>中国共产党与领袖人物</a>
+					<ul>
+						<li><a href="gongchandang.html">中国共产党</a></li>
+						<li><a href="shengping.html">毛泽东生平</a></li>
+						<li><a href="daibiaoYX.html">代表人物</a></li>
+					</ul>
+				</li>
+				<li><a>纪念与传承</a>
+					<ul>
+						<li><a href="jinian.html">纪念馆</a></li>
+						<li><a href="zuobiao.html">革命地标</a></li>
+					</ul>
+				</li>
+			</ul>
+			<br /> <br />
+			<div class="content-box">
+				<link rel="stylesheet" href="css/wenhua.css">
+				<div class="scroll-content" id="scrollContent">
+					<h3 align="middle">二、计划经济体制时期的国家银行（1953--1978年）</h3>
+
+					　　<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+						在统一的计划体制中，自上而下的人民银行体制，成为国家吸收、动员、集中和分配信贷资金的基本手段。随着社会主义改造的加快，私营金融业纳入了公私合营银行轨道，形成了集中统一的金融体制，中国人民银行作为国家金融管理和货币发行的机构，既是管理金融的国家机关又是全面经营银行业务的国家银行。
+					</p>
+
+					　　<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+						与高度集中的银行体制相适应，从1953年开始建立了集中统一的综合信贷计划管理体制，即全国的信贷资金，不论是资金来源还是资金运用，都由中国人民银行总行统一掌握，实行“统存统贷”的管理办法银行信贷计划纳入国家经济计划，成为国家管理经济的重要手段。高度集中的国家银行体制，为大规模的经济建设进行全面的金融监督和服务。
+					</p>
+
+					　　<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+						中国人民银行担负着组织和调节货币流通的职能，统一经营各项信贷业务，在国家计划实施中具有综合反映和货币监督功能。银行对国有企业提供超定额流动资金贷款、季节性贷款和少量的大修理贷款，对城乡集体经济、个体经济和私营经济提供部分生产流动资金贷款，对农村中的贫困农民提供生产贷款、口粮贷款和其他生活贷款。这种长期资金归财政、短期资金归银行，无偿资金归财政、有偿资金归银行，定额资金归财政、超定额资金归银行的体制，一直延续到1978年，期间虽有几次变动，基本格局变化不大。
+					</p>
+
+				</div>
+			</div>
+		</div>
+		<button onclick="topFunction()" id="myBtn" title="回顶部">返回顶部</button>
+		<script src="js/return_top.js"></script>
+		<p align="middle" style="font-size: 20px;">copyright &copy 碱基互补配队 </p>
+	</body>
+</html>

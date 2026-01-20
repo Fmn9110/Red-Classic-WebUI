@@ -1,0 +1,462 @@
+* {
+	border: 0;
+	box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+}
+
+.contain {
+	position: relative;
+}
+
+.main-image {
+	width: 1472px;
+	height: 350px;
+	background-position: left;
+	background-attachment: fixed;
+}
+
+.date-container {
+	position: fixed;
+	top: 10px;
+	right: 10px;
+	background: rgba(255, 255, 255, 0);
+	padding: 10px;
+	font-size: 20px;
+	z-index: 2;
+}
+
+
+
+.a {
+	text-decoration: none;
+	color: white;
+	display: block;
+	padding: 0 20px;
+	white-space: nowrap;
+	font-family: "仿宋";
+	font-weight: bold;
+
+}
+
+.dh1 {
+	list-style: none;
+	display: flex;
+	justify-content: center;
+	padding-left: 0;
+	margin: 0 auto;
+	width: 100%;
+	font-size: 26px;
+}
+
+.dh2 {
+	line-height: 60px;
+	text-align: center;
+	position: relative;
+	float: none;
+	box-sizing: border-box;
+	color: white;
+	text-decoration: none;
+	padding: 0 20px;
+	border: 2px solid gold;
+	z-index: 10;
+}
+
+.dh3 {
+	position: absolute;
+	left: 0;
+	top: 60px;
+	display: none;
+	padding-left: 0;
+	list-style: none;
+	box-sizing: border-box;
+	width: 100%;
+}
+
+.dh4 {
+	float: none;
+	margin-top: 2px;
+	background-color: red;
+	z-index: 2;
+	border: 2px solid gold;
+
+}
+
+.dh4 a:hover {
+	color: orange;
+	background-color: red;
+
+}
+
+.dh2:hover ul {
+	display: block;
+}
+
+
+.content-box {
+	width: 80%;
+	margin: 50px auto;
+	border: 5px solid gold;
+	padding: 10px;
+	box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+	display: flex;
+	flex-direction: row;
+}
+
+.image-box {
+	width: 40%;
+}
+
+.custom-image {
+	width: 70%;
+	display: block;
+}
+
+.text-box {
+	width: 60%;
+	overflow: auto;
+}
+
+.scroll-content {
+	text-align: left;
+	margin-top: 15px;
+	color: white;
+	font-size: 25px;
+}
+
+.body,
+.button,
+.input {
+	font: 1em Hind, sans-serif;
+	line-height: 1.5em;
+	color: #171717;
+}
+
+.body,
+.search-bar {
+	display: flex;
+}
+
+.body {
+	background: #f1f1f1;
+	height: 100vh;
+}
+
+
+body {
+	margin: 0;
+	padding: 0;
+	font-family: "微软雅黑";
+	font-size: 16px;
+}
+
+a:hover {
+	color: orange;
+	background-color: transparent;
+	padding: 0 20px;
+	text-decoration: none;
+}
+
+
+img {
+	border: 0;
+}
+
+.lf {
+	float: left;
+	display: inline
+}
+
+.rf {
+	float: right;
+	display: inline
+}
+
+.zb {
+	width: 1200px;
+	overflow: hidden;
+	margin: 7px auto 0;
+}
+
+.scp {
+	padding-top: 15px;
+}
+
+.s {
+	height: 2em;
+	line-height: 2em;
+	padding-left: 8px;
+	color: #525252;
+}
+
+.s a:link,
+.s a:visited {
+	color: white;
+	font-size: 1em;
+}
+
+.s a:hover {
+	color: gold;
+}
+
+.xinw {
+	width: 320px;
+	overflow: hidden;
+	border: gold 1px solid;
+	margin-left: 15px;
+	height: 480px
+}
+
+.xinw1 {
+	width: 320px;
+	overflow: hidden;
+	margin: auto;
+	border-bottom: gold 1px solid;
+	padding: 8px 0 0 0
+}
+
+.xinw1t {
+	height: 35px;
+	line-height: 35px;
+	text-align: center;
+}
+
+.xinw1t a:link,
+.xinw1t a:visited {
+	color: wheat;
+	font-size: 20px;
+}
+
+.xinw1t a:hover {
+	color: gold;
+}
+
+.xinw1z {
+	width: 372px;
+	overflow: hidden;
+	line-height: 20px;
+	color: white;
+	text-indent: 2em;
+	padding-bottom: 10px
+}
+
+.xinw1z a:link,
+.xinw1z a:visited {
+	color: wheat
+}
+
+.ty {
+	height: 2.5em;
+	overflow: hidden;
+	border: gold 1px solid;
+}
+
+.margin-r17 {
+	margin-right: 15px;
+}
+
+.tw1x1 {
+	width: 423px;
+	overflow: hidden;
+	margin-top: 10px;
+}
+
+.lf {
+	float: left;
+	display: inline
+}
+
+.zal {
+	float: left;
+	padding-left: 18px;
+	font-size: 1.2em;
+	line-height: 2em;
+	color: wheat;
+}
+
+.zag {
+	float: right;
+	padding-right: 8px;
+	line-height: 2.5em;
+}
+
+.zag a:link,
+.zag a:visited {
+	color: pink;
+}
+
+.zag a:hover {
+	color: gold;
+}
+
+.tw1x1d {
+	border: gold 1px solid;
+	border-top: none;
+	overflow: hidden;
+	width: 323px;
+	padding: 8px
+}
+
+.tw1x1d1 {
+	border: gold 1px solid;
+	border-top: none;
+	overflow: hidden;
+	width: 423px;
+	padding: 8px
+}
+
+.shh {
+	margin-top: 0px;
+	width: 330px;
+	margin: 0 auto;
+}
+
+.shh li {
+	line-height: 2em;
+	width: 100%;
+	color: #525252;
+	float: left;
+	overflow: hidden;
+	text-overflow: ellipsis;
+	white-space: nowrap;
+	font-size: 18px;
+}
+
+.shh li a:link,
+.shh li a:visited {
+	color: white;
+}
+
+.shh li a:hover {
+	color: gold;
+}
+
+.tw1x2 {
+	width: 323px;
+	overflow: hidden;
+	margin-top: 10px;
+}
+
+.rf {
+	float: right;
+	display: inline
+}
+
+a {
+	text-decoration: none;
+}
+
+.xinw1z a:hover {
+	color: greenyellow;
+}
+
+.search-container {
+	position: fixed;
+	top: 30px;
+	right: 10px;
+	font-size: 20px;
+
+}
+
+.search-container form input[type="submit"] {
+	font-size: 20px;
+}
+
+.search-bar input,
+.search-btn,
+.search-btn:before,
+.search-btn:after {
+	transition: all 0.25s ease-out;
+}
+
+.search-bar input,
+.search-btn {
+	width: 3em;
+	height: 3em;
+}
+
+.search-bar input:invalid:not(:focus),
+.search-btn {
+	cursor: pointer;
+}
+
+.search-bar,
+.search-bar input:focus,
+.search-bar input:valid {
+	width: 100%;
+}
+
+.search-bar input:focus,
+.search-bar input:not(:focus)+.search-btn:focus {
+	outline: transparent;
+}
+
+.search-bar {
+	margin: auto;
+	padding: 1.5em;
+	justify-content: center;
+	max-width: 30em;
+}
+
+.search-bar input {
+	background: transparent;
+	border-radius: 1.5em;
+	box-shadow: 0 0 0 0.4em #171717 inset;
+	padding: 0.75em;
+	transform: translate(0.5em, 0.5em) scale(0.5);
+	transform-origin: 100% 0;
+	appearance: none;
+}
+
+.search-bar input::-webkit-search-decoration {
+	-webkit-appearance: none;
+}
+
+.search-bar input:focus,
+.search-bar input:valid {
+	background: #fff;
+	border-radius: 0.375em 0 0 0.375em;
+	box-shadow: 0 0 0 0.1em #d9d9d9 inset;
+	transform: scale(1);
+}
+
+.search-btn {
+	background: #171717;
+	border-radius: 00.75em 0.75em 0/01.5em 1.5em 0;
+	padding: 0.75em;
+	position: relative;
+	transform: translate(0.25em, 0.25em) rotate(45deg) scale(0.25, 0.125);
+	transform-origin: 0 50%;
+}
+
+.search-btn:before {
+	border-radius: 50%;
+	box-shadow: 0 0 0 0.2em #f1f1f1 inset;
+	top: 0.75em;
+	left: 0.75em;
+	width: 1.2em;
+	height: 1.2em;
+}
+
+.search-btn:after {
+	background: #f1f1f1;
+	border-radius: 00.25em 0.25em 0;
+	top: 51%;
+	left: 51%;
+	width: 0.75em;
+	height: 0.25em;
+	transform: translate(0.2em, 0) rotate(45deg);
+	transform-origin: 0 50%;
+}
+
+.search-btn span {
+	display: inlne-block;
+	overflow: hidden;
+	width: 1px;
+	height: 1px;
+}
+
+.search-bar input:focus+.search-btn,
+.search-bar input:valid+.search-btn {
+	background: #2762f3;
+	bor

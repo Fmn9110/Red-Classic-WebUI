@@ -1,0 +1,60 @@
+* {
+	margin: 0;
+	padding: 0;
+}
+
+.image-container {
+	width: 100%;
+	max-width: 1500px;
+	margin: 20px auto;
+	overflow: hidden;
+}
+
+.image-box {
+	float: left;
+	width: 23%;
+	padding-bottom: 23%;
+	margin: 0.5%;
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	transition: transform 0.5s ease;
+}
+
+.image-box:hover {
+	transform: scale(1.05);
+	box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+.titles {
+	position: absolute;
+	width: 100%;
+	font-size: 20px;
+	color: yellow;
+	text-align: center;
+	top: 100%;
+	left: 0;
+	opacity: 0;
+	transform: translateY(100%);
+	transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.image-box:hover .titles {
+	opacity: 1;
+	transform: translateY(0);
+}
+
+.origin-link {
+	text-align: center;
+	margin-top: 20px;
+	font-size: 24px;
+}
+
+.origin-link a {
+	text-decoration: none;
+	color: white;
+}
+
+.origin-link a:hover {
+	color: yellow;
+}

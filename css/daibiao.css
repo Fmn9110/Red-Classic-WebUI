@@ -1,0 +1,32 @@
+.content-box {
+	width: 80%;
+	margin: 20px auto;
+	overflow: hidden;
+	border: 2px solid gold;
+	padding: 10px;
+	box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+	height: 300px;
+	display: flex;
+	flex-direction: row;
+}
+
+.image-box {
+	width: 30%;
+}
+
+.custom-image {
+	width: 70%;
+	display: block;
+}
+
+.text-box {
+	width: 70%;
+	overflow: auto;
+}
+
+.scroll-content {
+	text-align: left;
+	margin-top: 15px;
+	color: white;
+	font-size: 28px;
+}

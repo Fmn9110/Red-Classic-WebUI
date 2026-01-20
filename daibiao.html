@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>红色经典</title>
+		<link href="css/return_top.css"  rel="stylesheet"/>
+		<script>
+			function displayDate() {
+				var today = new Date();
+				var date = today.getFullYear() + '-' + (today.getMonth() + 1) + '-' + today.getDate();
+				var time = today.getHours() + ':' + today.getMinutes() + ':' + today.getSeconds();
+				document.getElementById("date").innerHTML = "今天的日期是：" + date + ",时间：" + time;
+			}
+			setInterval(displayDate, 1000);
+		</script>
+		<link rel="stylesheet" href="css/logan.css">
+		<style>
+			body {
+				background: url("img/4.jpg");
+				background-attachment: fixed;
+				background-position: center;
+				background-size: cover;
+			}
+		</style>
+	</head>
+	<body onload="displayDate()">
+		<div class="contain">
+			<img src="img/3.jpg" alt="红色经典" class="main-image">
+			<div class="date-container" id="date"></div>
+			<div class="search-container">
+				<form action="" class="search-bar">
+					<label>站内搜索：</label>
+					<input name="search" type="search" pattern=".*\s.*" required>
+					<button class="search-btn" type="submit"></button>
+				</form>
+			</div>
+			<ul>
+				<li><a href="mainSY.html">首页</a></li>
+				<li><a>中国革命起点</a>
+					<ul>
+						<li><a href="wuchang.html">武昌起义</a></li>
+					</ul>
+				</li>
+				<li><a>思想启蒙与文化革新</a>
+					<ul>
+						<li><a href="wenhua.html">新文化运动</a></li>
+						<li><a href="daibiao.html">代表人物</a></li>
+					</ul>
+				</li>
+				<li><a>中国共产党与领袖人物</a>
+					<ul>
+						<li><a href="gongchandang.html">中国共产党</a></li>
+						<li><a href="shengping.html">毛泽东生平</a></li>
+						<li><a href="daibiaoYX.html">代表人物</a></li>
+					</ul>
+				</li>
+				<li><a>纪念与传承</a>
+					<ul>
+						<li><a href="jinian.html">纪念馆</a></li>
+						<li><a href="zuobiao.html">革命地标</a></li>
+					</ul>
+				</li>
+			</ul>
+			<div class="content-box">
+				<link rel="stylesheet" href="css/daibiao.css">
+				<div class="image-box">
+					<img src="img/DZ.png" alt="图片1" class="custom-image">
+				</div>
+				<div class="text-box">
+					<div class="scroll-content">
+						<p>●李大钊（1889年10月29日-1927年4月28日），河北乐亭人，中国共产主义运动的先驱，伟大的马克思主义者、杰出的无产阶级革命家、中国共产党的主要创始人之一。李大钊在《新青年》上发表了《庶民的胜利》《布尔什维主义的胜利》等文章，传播马克思主义并主张向俄国十月革命学习。
+						</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="content-box">
+				<div class="image-box">
+					<img src="img/DX.png" alt="图片2" class="custom-image">
+				</div>
+				<div class="text-box">
+					<div class="scroll-content">
+						<p>● 陈独秀&nbsp;早年留学日本，参加了辛亥革命及反对袁世凯复辟帝制的斗争。和李大钊等人举行了新文化运动。1915年，在上海创办《青年杂志》（后改为《新青年》），高举“民主”和“科学”这两面旗帜。发表抨击尊孔复古的文章，提出“打倒孔家店”全面否定儒家学说。陈独秀提出了政治民主、信仰民主、经济民主、社会民主和伦理民主的主张，号召人们拿起民主这个武器和旧的意识形态进行斗争。陈独秀举起了新文化的大旗，揭开了一场规模空前的新文化运动的序幕。《新青年》和北大成为宣传新文化运动的主要阵地。
+						</p>
+					</div>
+				</div>
+			</div>
+			<div class="content-box">
+				<div class="image-box">
+					<img src="img/LX.png" alt="图片3" class="custom-image">
+				</div>
+				<div class="text-box">
+					<div class="scroll-content">
+						<p>● 鲁迅（1881年9月25日－1936年10月19日），原名周树人，字豫山，后改字豫才，
+							浙江绍兴会稽县人，中国现代伟大的无产阶级文学家、思想家和革命家。新文化运动的领导人、文化运动的支持者，是中国无产阶级文学的奠基人，也是中国现代文学的一面旗帜。鲁迅早年留学日本，1918年初参加《新青年》的编辑工作，毛泽东称赞他是伟大的文学家，思想家，革命家。被称为“民族魂”。《狂人日记》是他的第一篇白话小说。
+						</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="content-box">
+				<div class="image-box">
+					<img src="img/HS.png" alt="图片4" class="custom-image">
+				</div>
+				<div class="text-box">
+					<div class="scroll-content">
+						<p>● 胡适（1891年12月17日——1962年2月24日）原名嗣穈，学名洪颀，字适之，笔名天风，藏晖，安徽绩溪人。曾任北京大学校长、台湾中央研究院院长、中华民国驻美大使等职。从美国留学回国后任北大教授，后任文学院院长。他积极参加新文化运动和文学革命运动，是文学革命和初期新文化运动中重要的代表人物。
+						</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="content-box">
+				<div class="image-box">
+					<img src="img/YP.png" alt="图片5" class="custom-image">
+				</div>
+				<div class="text-box">
+					<div class="scroll-content">
+						<p>● 蔡元培（1868年1月11日—1940年3月5日）是著名民主革命家和教育家，他在学术上实行“兼容并包、百家争鸣”的方针。他在担任北大校长期间实行了一系列改革：提倡学术研究，展开百家争鸣，不拘一格选人才，对中外教员一视同仁等。通过改革，使北大成为当时全国思想活跃、学术兴盛的最高学府，培养造就了一批具有新思想的青年。
+						</p>
+					</div>
+				</div>
+			</div>
+		</div>
+		<button onclick="topFunction()" id="myBtn" title="回顶部">返回顶部</button>
+		 <script src="js/return_top.js"></script>
+		<p align="middle" style="font-size: 20px;">copyright &copy 碱基互补配队 </p>
+	</body>
+</html>

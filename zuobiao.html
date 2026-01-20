@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>红色经典</title>
+		<link href="css/return_top.css" rel="stylesheet" />
+		<script>
+			function displayDate() {
+				var today = new Date();
+				var date = today.getFullYear() + '-' + (today.getMonth() + 1) + '-' + today.getDate();
+				var time = today.getHours() + ':' + today.getMinutes() + ':' + today.getSeconds();
+				document.getElementById("date").innerHTML = "今天的日期是：" + date + ",时间：" + time;
+			}
+			setInterval(displayDate, 1000);
+		</script>
+		<link rel="stylesheet" href="css/logan.css">
+		<style>
+			body {
+				background: url("img/4.jpg");
+				background-attachment: fixed;
+				background-position: center;
+				background-size: cover;
+			}
+		</style>
+	</head>
+	<body onload="displayDate()">
+		<div class="contain">
+			<img src="img/3.jpg" alt="红色经典" class="main-image">
+			<div class="date-container" id="date"></div>
+			<div class="search-container">
+				<form action="" class="search-bar">
+					<label>站内搜索：</label>
+					<input name="search" type="search" pattern=".*\s.*" required>
+					<button class="search-btn" type="submit"></button>
+				</form>
+			</div>
+			<div id="nav">
+				<link rel="stylesheet" href="css/zuobiao.css">
+				<ul>
+					<li><a href="mainSY.html">首页</a></li>
+					<li><a>中国革命起点</a>
+						<ul>
+							<li><a href="wuchang.html">武昌起义</a></li>
+						</ul>
+					</li>
+					<li><a>思想启蒙与文化革新</a>
+						<ul>
+							<li><a href="wenhua.html">新文化运动</a></li>
+							<li><a href="daibiao.html">代表人物</a></li>
+						</ul>
+					</li>
+					<li><a>中国共产党与领袖人物</a>
+						<ul>
+							<li><a href="gongchandang.html">中国共产党</a></li>
+							<li><a href="shengping.html">毛泽东生平</a></li>
+							<li><a href="daibiaoYX.html">代表人物</a></li>
+						</ul>
+					</li>
+					<li><a>纪念与传承</a>
+						<ul>
+							<li><a href="jinian.html">纪念馆</a></li>
+							<li><a href="zuobiao.html">革命地标</a></li>
+						</ul>
+					</li>
+				</ul>
+			</div>
+			<div class="image-container">
+				<a target="_blank" href="https://dp.pconline.com.cn/dphoto/list_3222217.html">
+					<div class="image-box" style="background-image: url('img/db1.jpg');">
+						<div class="titles">革命圣地西柏坡</div>
+					</div>
+				</a>
+				<a target="_blank"
+					href="https://www.sohu.com/picture/397501293?scm=1002.220022.d2.0-0&spm=smpc.pic-land.pic-hot.17.1591239726333sva2aft">
+					<div class="image-box" style="background-image: url('img/db2.jpeg');">
+						<div class="titles">江西新余地标仰天岗革命烈士纪念碑</div>
+					</div>
+				</a>
+				<a target="_blank" href="https://baijiahao.baidu.com/s?id=1698367312312369975&wfr=spider&for=pc">
+					<div class=" image-box" style="background-image: url('img/db3.jpeg');">
+						<div class="titles">红色文化，革命地标之内蒙古篇(上)</div>
+					</div>
+				</a>
+				<a target="_blank" href="https://new.qq.com/rain/a/20210712A01QC600">
+					<div class="image-box" style="background-image: url('img/db4.jpg');">
+						<div class="titles">红色地标太原古都龙城山西革命红色摇篮</div>
+					</div>
+				</a>
+				<a target="_blank" href="https://www.douyin.com/note/7120126168266788135">
+					<div class="image-box" style="background-image: url('img/db5.jpg');">
+
+					</div>
+				</a>
+				<div class="image-box" style="background-image: url('img/db6.jpg');">
+
+				</div>
+				<div class="image-box" style="background-image: url('img/db7.jpg');">
+
+				</div>
+				<div class="image-box" style="background-image: url('img/db8.jpg');">
+
+				</div>
+			</div>
+
+
+
+
+			<div class="origin-link">
+				<a href="https://map.baidu.com/poi/%E4%BA%95%E5%86%88%E5%B1%B1%E5%B8%82%E9%9D%A9%E5%91%BD%E8%80%81%E6%A0%B9%E6%8D%AE%E5%9C%B0%E5%BB%BA%E8%AE%BE%E5%A7%94%E5%91%98%E4%BC%9A%E5%8A%9E%E5%85%AC%E5%AE%A4/@12723586.915,3073461.24,19z?uid=973331c5521ed88c9ee321ec&ugc_type=3&ugc_ver=1&device_ratio=2&compat=1&pcevaname=pc4.1&querytype=detailConInfo&da_src=shareurl"
+					target="_blank">转到革命起源</a>
+			</div>
+		</div>
+		<button onclick="topFunction()" id="myBtn" title="回顶部">返回顶部</button>
+		<script src="js/return_top.js"></script>
+		<p align="middle" style="font-size: 20px;">copyright &copy 碱基互补配队 </p>
+	</body>
+</html>

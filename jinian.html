@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>纪念毛泽东</title>
+		<link rel="stylesheet" href="css/liuyanlan.css">
+		<script src="js/liuyanlan.js"></script>
+		<style>
+			body {
+
+				background: url("img/JNG.jpg");
+				background-size: cover;
+				background-color: rgba(255, 255, 255, 0);
+
+			}
+
+			.body {
+				margin: 10px auto;
+				width: 400px;
+				font: 75%/120% Arial, Helvetica, sans-serif;
+				color: black;
+				background: url("img/white.png");
+				background-size: cover;
+			}
+		</style>
+		<video controls="true" autoplay="true" name="media" loop="true" hidden="true">
+			<source src="img/国际歌(伴奏) .mp3" type="audio/mpeg">
+		</video>
+	</head>
+	<body>
+		<div class="container" style="--t:12s">
+			<div>
+				<span>新时代新思想</span>
+				<span>百年目标的实现</span>
+				<span>纪念英烈，谨记历史</span>
+				<span>铭记革命先辈</span>
+				<span>心系烈士，回顾历史</span>
+			</div>
+			<div>
+				<span>祖国的发展是我们的责任！</span>
+				<span>百年目标的实现</span>
+				<span>牢记历史</span>
+				<span>铭记革命先辈</span>
+				<span>心系烈士，回顾历史</span>
+			</div>
+
+		</div>
+		<div class="container" style="--t:18s">
+			<div>
+				<span>团结一心，共筑中国梦！</span>
+				<span>百年目标的实现</span>
+				<span>牢记历史</span>
+				<span>颂扬英烈功勋，凝聚民族力量</span>
+				<span>坚定信念，开创未来</span>
+			</div>
+			<div>
+				<span> 每一寸土地都是我们的家园！</span>
+				<span>汲取红色力量，在学思践悟中凝聚力量。</span>
+				<span>牢记历史</span>
+				<span>铭记革命先辈</span>
+				<span>传承红色基因，赓续红色血脉，传承奋斗精神</span>
+			</div>
+
+		</div>
+		<div class="body">
+			<details>
+				<ol class="message_list">
+					<li>
+						<p class="message_head"><cite>张三:</cite> <span class="timestamp">1分钟前</span></p>
+						<div class="message_body">
+							<p>我自豪我是中国人！
+							</p>
+						</div>
+					</li>
+					<li>
+						<p class="message_head"><cite>李四:</cite> <span class="timestamp">2分钟前</span></p>
+						<div class="message_body">
+							<p>祖国万岁，繁荣昌盛！</p>
+						</div>
+					</li>
+					<li>
+						<p class="message_head"><cite>王五:</cite> <span class="timestamp">1天前</span></p>
+						<div class="message_body">
+							<p>颂扬英烈功勋，凝聚民族力量</p>
+						</div>
+					</li>
+					<li>
+						<p class="message_head"><cite>赵六:</cite> <span class="timestamp">2天前</span></p>
+						<div class="message_body">
+							<p>顶</p>
+						</div>
+					</li>
+					<li>
+						<p class="message_head"><cite>钱七:</cite> <span class="timestamp">3天前</span></p>
+						<div class="message_body">
+							<p>感恩祖国，让我们共筑美好未来！</p>
+						</div>
+					</li>
+					<li>
+						<p class="message_head"><cite>孙八:</cite> <span class="timestamp">5天前</span></p>
+						<div class="message_body">
+							<p>珍惜幸福生活，莫忘烈士功勋 </p>
+						</div>
+					</li>
+					<li>
+						<p class="message_head"><cite>周九:</cite> <span class="timestamp">6 天前</span></p>
+						<div class="message_body">
+							<p>珍惜幸福生活，莫忘烈士功勋 </p>
+						</div>
+					</li>
+					<li>
+						<p class="message_head"><cite>吴十:</cite> <span class="timestamp">7天前</span></p>
+						<div class="message_body">
+							<p>纪念英烈，谨记历史</p>
+						</div>
+					</li>
+					<li>
+						<p class="message_head"><cite>韩十七:</cite> <span class="timestamp">8 天前</span></p>
+						<div class="message_body">
+							<p>红色基因代代相传，烈士精神永不磨灭</p>
+						</div>
+					</li>
+				</ol>
+				<p class="collapse_buttons">
+					<a href="jinian.html" class="collpase_all_message">收起所有消息</a>
+				</p>
+				<br />
+			</details>
+			<div class="message_form">
+				<input type="text" id="message_input" placeholder="输入您的留言..." maxlength="255" />
+				<span class="timestamp" id="timestamp"></span>
+				<button class="send_button" onclick="sendMessage()">发送</button>
+			</div>
+
+
+		</div>
+
+	</body>
+</html>

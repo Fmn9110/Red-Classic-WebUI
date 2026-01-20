@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>红色经典</title>
+		<link href="css/return_top.css" rel="stylesheet" />
+		<script>
+			function displayDate() {
+				var today = new Date();
+				var date = today.getFullYear() + '-' + (today.getMonth() + 1) + '-' + today.getDate();
+				var time = today.getHours() + ':' + today.getMinutes() + ':' + today.getSeconds();
+				document.getElementById("date").innerHTML = "今天的日期是：" + date + ",时间：" + time;
+			}
+			setInterval(displayDate, 1000);
+		</script>
+		<link rel="stylesheet" href="css/logan.css">
+		<style>
+			body {
+				background: url("img/4.jpg");
+				background-attachment: fixed;
+				background-position: center;
+				background-size: cover;
+			}
+		</style>
+	</head>
+	<body onload="displayDate()">
+		<div class="contain">
+			<img src="img/3.jpg" alt="红色经典" class="main-image">
+			<div class="date-container" id="date"></div>
+			<div class="search-container">
+				<form action="" class="search-bar">
+					<label>站内搜索：</label>
+					<input name="search" type="search" pattern=".*\s.*" required>
+					<button class="search-btn" type="submit"></button>
+				</form>
+			</div>
+			<ul>
+				<li><a href="mainSY.html">首页</a></li>
+				<li><a>中国革命起点</a>
+					<ul>
+						<li><a href="wuchang.html">武昌起义</a></li>
+					</ul>
+				</li>
+				<li><a>思想启蒙与文化革新</a>
+					<ul>
+						<li><a href="wenhua.html">新文化运动</a></li>
+						<li><a href="daibiao.html">代表人物</a></li>
+					</ul>
+				</li>
+				<li><a>中国共产党与领袖人物</a>
+					<ul>
+						<li><a href="gongchandang.html">中国共产党</a></li>
+						<li><a href="shengping.html">毛泽东生平</a></li>
+						<li><a href="daibiaoYX.html">代表人物</a></li>
+					</ul>
+				</li>
+				<li><a>纪念与传承</a>
+					<ul>
+						<li><a href="jinian.html">纪念馆</a></li>
+						<li><a href="zuobiao.html">革命地标</a></li>
+					</ul>
+				</li>
+			</ul>
+			<br /> <br />
+			<div class="content-box">
+				<link rel="stylesheet" href="css/wenhua.css">
+				<div class="scroll-content" id="scrollContent">
+					<h3 align="middle">一、中国人民银行的创建与国家银行体系的建立（1948--1952年）</h3>
+
+					　　<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+						1948年12月1日，中国人民银行在河北省石家庄市宣布成立。华北人民政府当天发出布告，由中国人民银行发行的人民币在华北、华东、西北三区的统一流通，所有公私款项收付及一切交易，均以人民币为本位货币。1949年2月，中国人民银行由石家庄市迁入北平。1949年9月，中国人民政治协商会议通过《中华人民共和国中央人民政府组织法》，把中国人民银行纳入政务院的直属单位系列，接受财政经济委员会指导，与财政部保持密切联系，赋予其国家银行职能，承担发行国家货币、经理国家金库、管理国家金融、稳定金融市场、支持经济恢复和国家重建的任务。
+					</p>
+
+					　　<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+						在国民经济恢复时期，中国人民银行在中央人民政府的统一领导下，着手建立统一的国家银行体系：一是建立独立统一的货币体系，使人民币成为境内流通的本位币，与各经济部门协同治理通货膨胀；二是迅速普建分支机构，形成国家银行体系，接管官僚资本银行，整顿私营金融业；三是实行金融管理，疏导游资，打击金银外币黑市，取消在华外商银行的特权，禁止外国货币流通，统一管理外汇；四是开展存款、放款、汇兑和外汇业务，促进城乡物资交流，为迎接经济建设做准备。到1952年国民经济恢复时期终结时，中国人民银行作为人民共和国的国家银行，建立了全国垂直领导的组织机构体系；统一了人民币发行，逐步收兑了解放区发行的货币，全部清除并限期兑换了国民党政府发行的货币，很快使人民币成为全国统一的货币；对各类金融机构实行了统一管理。中国人民银行充分运用货币发行和货币政策，实行现金管理，开展“收存款、建金库、灵活调拨”，运用折实储蓄和存放款利率等手段调控市场货币供求，扭转了新中国成立初期金融市场混乱的状况，终于制止了国民党政府遗留下来的长达二十年之久的恶性通货膨胀。同时，按照“公私兼顾、劳资两利、城乡互助、内外交流”的政策，配合工商业的调整，灵活调度资金，支持了国营经济的快速成长，适度地增加了对私营经济和个体经济的贷款；便利了城乡物资交流，为人民币币值的稳定和国民经济的恢复与发展做出了重大贡献。
+					</p>
+
+
+				</div>
+			</div>
+		</div>
+		<button onclick="topFunction()" id="myBtn" title="回顶部">返回顶部</button>
+		<script src="js/return_top.js"></script>
+		<p align="middle" style="font-size: 20px;">copyright &copy 碱基互补配队 </p>
+	</body>
+</html>

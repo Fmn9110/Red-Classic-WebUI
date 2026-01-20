@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>红色经典</title>
+		<link href="css/return_top.css"  rel="stylesheet"/>
+		<script>
+			function displayDate() {
+				var today = new Date();
+				var date = today.getFullYear() + '-' + (today.getMonth() + 1) + '-' + today.getDate();
+				var time = today.getHours() + ':' + today.getMinutes() + ':' + today.getSeconds();
+				document.getElementById("date").innerHTML = "今天的日期是：" + date + ",时间：" + time;
+			}
+			setInterval(displayDate, 1000);
+		</script>
+		<link rel="stylesheet" href="css/logan.css">
+		<style>
+			body {
+				background: url("img/4.jpg");
+				background-attachment: fixed;
+				background-position: center;
+				background-size: cover;
+			}
+		</style>
+	</head>
+	<body onload="displayDate()">
+		<div class="contain">
+			<img src="img/3.jpg" alt="红色经典" class="main-image">
+			<div class="date-container" id="date"></div>
+			<div class="search-container">
+				<form action="" class="search-bar">
+					<label>站内搜索：</label>
+					<input name="search" type="search" pattern=".*\s.*" required>
+					<button class="search-btn" type="submit"></button>
+				</form>
+			</div>
+			<ul>
+				<li><a href="mainSY.html">首页</a></li>
+				<li><a>中国革命起点</a>
+					<ul>
+						<li><a href="wuchang.html">武昌起义</a></li>
+					</ul>
+				</li>
+				<li><a>思想启蒙与文化革新</a>
+					<ul>
+						<li><a href="wenhua.html">新文化运动</a></li>
+						<li><a href="daibiao.html">代表人物</a></li>
+					</ul>
+				</li>
+				<li><a>中国共产党与领袖人物</a>
+					<ul>
+						<li><a href="gongchandang.html">中国共产党</a></li>
+						<li><a href="shengping.html">毛泽东生平</a></li>
+						<li><a href="daibiaoYX.html">代表人物</a></li>
+					</ul>
+				</li>
+				<li><a>纪念与传承</a>
+					<ul>
+						<li><a href="jinian.html">纪念馆</a></li>
+						<li><a href="zuobiao.html">革命地标</a></li>
+					</ul>
+				</li>
+			</ul>
+			<br /> <br />
+			<div class="content-box">
+				<link rel="stylesheet" href="css/wenhua.css">
+				<div class="scroll-content" id="scrollContent">
+					<h3 align="middle">我爱这土地</h3>
+					<p align="middle">&nbsp;&nbsp;&nbsp;&nbsp;——艾青</p>
+					<p align="middle">假如我是一只鸟，</p>
+					<p align="middle">我也应该用嘶哑的喉咙歌唱：</p>
+					<p align="middle">这被暴风雨所打击着的土地，</p>
+					<p align="middle">这永远汹涌着我们的悲愤的河流</p>，
+					<p align="middle">这无止息地吹刮着的激怒的风，</p>
+					<p align="middle">和那来自林间的无比温柔的黎明……</p>
+					<p align="middle">——然后我死了，</p>
+					<p align="middle">连羽毛也腐烂在土地里面。</p>
+					<p align="middle">为什么我的眼里常含泪水？</p>
+					<p align="middle">因为我对这土地爱得深沉……</p><br />
+					　　<h3 align="middle">《忆秦娥·娄山关》</h3>
+					　　<p align="middle">西风烈，长空雁叫霜晨月。</p>
+					　　<p align="middle">霜晨月，马蹄声碎，喇叭声咽。</p>
+					　　<p align="middle">雄关漫道真如铁，而今迈步从头越。</p>
+					　　<p align="middle">从头越，苍山如海，残阳如血。</p><br />
+					　　<h3 align="middle">《卜算子·咏梅》</h3>
+
+					　　<p align="middle">风雨送春归，飞雪迎春到。</p>
+
+					　　<p align="middle">已是悬崖百丈冰，犹有花枝俏。</p>
+
+					　　<p align="middle">俏也不争春，只把春来报。</p>
+
+					　　<p align="middle">待到山花烂漫时，她在丛中笑。</p><br />
+					　　<h3 align="middle">《沁园春·雪》</h3>
+
+					　　<p align="middle">北国风光，千里冰封，万里雪飘。</p>
+
+					　　<p align="middle">望长城内外，惟馀莽莽；</p>
+
+					　　<p align="middle">大河上下，顿失滔滔。</p>
+
+					　　<p align="middle">山舞银蛇，原驰蜡象，</p>
+
+					　　<p align="middle">欲与天公试比高。</p>
+
+					　　<p align="middle">须晴日，看红装素裹，分外妖娆。</p>
+
+					　　<p align="middle">江山如此多娇，引无数英雄竞折腰。</p>
+
+					　　<p align="middle">惜秦皇汉武，略输文采；</p>
+
+					　　<p align="middle">唐宗宋祖，稍逊风骚。</p>
+
+					　　<p align="middle">一代天骄，成吉思汗，</p>
+
+					　　<p align="middle">只识弯弓射大雕。</p>
+
+					　　<p align="middle">俱往矣，数风流人物，还看今朝。</p>
+				</div>
+			</div>
+		</div>
+		<button onclick="topFunction()" id="myBtn" title="回顶部">返回顶部</button>
+		 <script src="js/return_top.js"></script>
+		<p align="middle" style="font-size: 20px;">copyright &copy 碱基互补配队 </p>
+	</body>
+</html>

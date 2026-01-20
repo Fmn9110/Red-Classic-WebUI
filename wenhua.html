@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>红色经典</title>
+		<link href="css/return_top.css"  rel="stylesheet"/>
+		<script>
+			function displayDate() {
+				var today = new Date();
+				var date = today.getFullYear() + '-' + (today.getMonth() + 1) + '-' + today.getDate();
+				var time = today.getHours() + ':' + today.getMinutes() + ':' + today.getSeconds();
+				document.getElementById("date").innerHTML = "今天的日期是：" + date + ",时间：" + time;
+			}
+			setInterval(displayDate, 1000);
+		</script>
+		<link rel="stylesheet" href="css/logan.css">
+		<style>
+			body {
+				background: url("img/4.jpg");
+				background-attachment: fixed;
+				background-position: center;
+				background-size: cover;
+			}
+		</style>
+	</head>
+	<body onload="displayDate()">
+		<div class="contain">
+			<img src="img/3.jpg" alt="红色经典" class="main-image">
+			<div class="date-container" id="date"></div>
+			<div class="search-container">
+				<form action="" class="search-bar">
+					<label>站内搜索：</label>
+					<input name="search" type="search" pattern=".*\s.*" required>
+					<button class="search-btn" type="submit"></button>
+				</form>
+			</div>
+			<ul>
+				<li><a href="mainSY.html">首页</a></li>
+				<li><a>中国革命起点</a>
+					<ul>
+						<li><a href="wuchang.html">武昌起义</a></li>
+					</ul>
+				</li>
+				<li><a>思想启蒙与文化革新</a>
+					<ul>
+						<li><a href="wenhua.html">新文化运动</a></li>
+						<li><a href="daibiao.html">代表人物</a></li>
+					</ul>
+				</li>
+				<li><a>中国共产党与领袖人物</a>
+					<ul>
+						<li><a href="gongchandang.html">中国共产党</a></li>
+						<li><a href="shengping.html">毛泽东生平</a></li>
+						<li><a href="daibiaoYX.html">代表人物</a></li>
+					</ul>
+				</li>
+				<li><a>纪念与传承</a>
+					<ul>
+						<li><a href="jinian.html">纪念馆</a></li>
+						<li><a href="zuobiao.html">革命地标</a></li>
+					</ul>
+				</li>
+			</ul>
+			<br /> <br />
+			<div class="image-text-box">
+				<img src="img/WH.jpg" alt="人物" class="custom-image">
+				<img src="img/WH3.jpg" alt="人物" class="custom-image">
+			</div>
+			<div class="content-box">
+				<link rel="stylesheet" href="css/wenhua.css">
+				<div class="scroll-content" id="scrollContent">
+					<h4>意义:</h4>
+					<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;新文化运动是中国近代史上一次空前的思想解放运动。它高举民主与科学的旗帜，对封建专制制度和封建思想文化进行了一次猛烈的扫荡，促进了中国人民特别是知识青年的觉醒，从根本上为五四运动的出现奠定了基础，也为马克思主义在中国的传播创造了条件，同时也为中国共产党的诞生做了思想准备。
+					</p>
+					<h4>●兴起背景</h4>
+					<h4>&nbsp;&nbsp;&nbsp;&nbsp;●政治</h4>
+					&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;●①帝国主义加紧侵略；<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;②军阀统治，日趋黑暗，必须继续进行反帝反封建斗争。
+					<h4>&nbsp;&nbsp;&nbsp;&nbsp;●经济</h4>
+					&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;●一战期间，中国民族资本主义进一步发展。民族资产阶级力量壮大，登上政治舞台，强烈要求实行民主政治，发展资本主义，这是根本原因。
+					<h4>&nbsp;&nbsp;&nbsp;&nbsp;●思想</h4>
+					&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;●①辛亥革命后，西方启蒙思想进一步传播，民主共和的思想深入人心。<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;●②北洋军阀（袁世凯为复辟帝制）推行尊孔复古的逆流（民主共和观念和尊孔复古逆流势不两立）。更为重要的是当时的人们对于辛亥革命失败的反思。经过辛亥革命，先进的知识分子认识到，革命失败的根源在于国民脑中缺乏民主共和意识，必须从文化思想上冲击封建思想和封建意识，通过普及共和思想来实现真正的共和政体。
+					<h4>&nbsp;&nbsp;&nbsp;&nbsp;●阶级</h4>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;●资产阶级强烈要求在中国实行民主政治。
+					<h4>&nbsp;&nbsp;&nbsp;&nbsp;●总结</h4>
+					&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;●新文化运动的出现既是当时特定历史时期经济、政治、思想文化诸因素综合作用的产物，也是近代中国经历长期的物质、思想准备基础上的必然结果。
+					<h4>&nbsp;&nbsp;&nbsp;&nbsp;●运动新阶段</h4>
+					&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;●1917年爆发了伟大的俄国十月社会主义革命，震动了全世界，也照亮了中国革命的道路。十月革命的胜利给中国带来了巨大影响，使中国先进的知识分子看到了民族解放和民族复兴的希望。新文化运动由此有了新的内容，进入了宣传十月革命、宣传马克思主义的新阶段。
+				</div>
+			</div>
+		</div>
+		<button onclick="topFunction()" id="myBtn" title="回顶部">返回顶部</button>
+		 <script src="js/return_top.js"></script>
+		<p align="middle" style="font-size: 20px;">copyright &copy 碱基互补配队 </p>
+	</body>
+</html>

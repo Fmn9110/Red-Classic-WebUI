@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>红色经典</title>
+		<link href="css/return_top.css"  rel="stylesheet"/>
+		<link rel="stylesheet" href="css/logan.css">
+		<script>
+			function displayDate() {
+				var today = new Date();
+				var date = today.getFullYear() + '-' + (today.getMonth() + 1) + '-' + today.getDate();
+				var time = today.getHours() + ':' + today.getMinutes() + ':' + today.getSeconds();
+				document.getElementById("date").innerHTML = "今天的日期是：" + date + ",时间：" + time;
+			}
+			setInterval(displayDate, 1000);
+		</script>
+		
+		<style>
+			body {
+				background: url("img/4.jpg");
+				background-attachment: fixed;
+				background-position: center;
+				background-size: cover;
+			}
+		</style>
+	</head>
+	<body onload="displayDate()">
+		<div class="contain">
+			<img src="img/3.jpg" alt="红色经典" class="main-image">
+			<div class="date-container" id="date"></div>
+			<div class="search-container">
+				<form action="" class="search-bar">
+					<label>站内搜索：</label>
+					<input name="search" type="search" pattern=".*\s.*" required>
+					<button class="search-btn" type="submit"></button>
+				</form>
+			</div>
+			<ul>
+				<li><a href="mainSY.html">首页</a></li>
+				<li><a>中国革命起点</a>
+					<ul>
+						<li><a href="wuchang.html">武昌起义</a></li>
+					</ul>
+				</li>
+				<li><a>思想启蒙与文化革新</a>
+					<ul>
+						<li><a href="wenhua.html">新文化运动</a></li>
+						<li><a href="daibiao.html">代表人物</a></li>
+					</ul>
+				</li>
+				<li><a>中国共产党与领袖人物</a>
+					<ul>
+						<li><a href="gongchandang.html">中国共产党</a></li>
+						<li><a href="shengping.html">毛泽东生平</a></li>
+						<li><a href="daibiaoYX.html">代表人物</a></li>
+					</ul>
+				</li>
+				<li><a>纪念与传承</a>
+					<ul>
+						<li><a href="jinian.html">纪念馆</a></li>
+						<li><a href="zuobiao.html">革命地标</a></li>
+					</ul>
+				</li>
+			</ul>
+			<br /> <br />
+			<div class="content-box">
+				<link rel="stylesheet" href="css/wenhua.css">
+				<div class="scroll-content" id="scrollContent">
+					<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;中国古代思想源远流长，经历了多次重要的更迭和演变。这些思想更迭不仅反映了不同历史时期的社会发展和文化背景，也体现了古代中国人民的智慧和思考。
+					</p><br />
+
+					<h3>一、远古时期的原始思维</h3><br />
+
+					<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;在远古时期，中国原始先民们面对着复杂多变的大自然，开始思考人类自身的地位和价值。这种思考逐渐形成了原始的宗教、神话和巫术等思维形式。在这个阶段，人们相信万物有灵，与自然和谐共生。这种思想对于中国古代文化的影响深远，至今仍在许多传统文化中有所体现。
+					</p><br />
+
+					<h3>二、春秋战国时期的百家争鸣</h3><br />
+
+					<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;春秋战国时期是中国历史上一个重要的转折点，也是中国古代思想的重要形成阶段。在这个时期，各个学派的思想家纷纷涌现，百家争鸣的局面逐渐形成。儒家、道家、墨家、法家等学派的思想对于中国古代政治、文化、哲学等领域都产生了深远的影响。这些学派的思想不仅为中国古代文化的发展奠定了基础，也为后世提供了丰富的思想资源。
+					</p> <br />
+					<h3>三、秦汉时期的儒家正统</h3><br />
+					<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;秦汉时期，中国进入了封建社会，儒家思想逐渐成为了社会的主流思想。儒家强调的是人与人之间的关系、道德修养和社会秩序的维护。在这个阶段，儒家思想成为了中国政治和文化的主导力量，对于中国古代社会的发展产生了深远的影响。同时，佛教和道教也在这一时期逐渐兴起，对中国古代思想产生了重要的影响。
+					</p><br />
+
+					<h3>四、宋明时期的理学兴起</h3><br />
+
+					<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;宋明时期，儒家思想得到了进一步的发展和深化。在这个阶段，理学逐渐成为了儒家思想的主流。理学强调的是对天理的追求和内心的修养，主张通过内心的反省来达到道德的完善和人生的意义。这种思想对于中国古代哲学和文化的发展产生了深远的影响，也对于后世的思想产生了重要的影响。
+					</p><br />
+
+					<h3>五、明清时期的启蒙与反思</h3><br />
+
+					<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;明清时期，随着封建社会的逐渐衰落和新思潮的兴起，中国进入了一个启蒙与反思的时期。在这个阶段，思想家们开始对传统思想进行反思和批判，提倡科学、民主和进步的思想。黄宗羲、顾炎武、王夫之等思想家的思想对于中国古代思想和文化的演变起到了重要的推动作用。同时，西方的文化也开始逐渐传入中国，对于中国古代思想产生了重要的影响和冲击。
+					</p><br />
+
+					<h3>六、近代以来的文化交流与融合</h3><br />
+
+					<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;近代以来，随着中国的逐渐开放和西方文化的传入，中国文化开始与其他文化进行交流和融合。在这个阶段，中国思想家们开始借鉴和吸收西方文化的优秀成果，与中国传统文化相结合，形成了新时期的多元文化。这种文化交流与融合不仅促进了中国文化的繁荣发展，也为世界文化的交流与融合提供了重要的借鉴和参考。
+					</p><br />
+
+					<p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;综上所述，中国古代思想经历了多个历史时期的更迭和演变，形成了丰富多彩的文化遗产。这些思想的更迭不仅反映了不同历史时期的社会发展和文化背景，也体现了古代中国人民的智慧和思考。这些思想不仅为中国古代文化的发展奠定了基础，也为后世提供了丰富的思想资源，对于中国文化的发展和演变产生了深远的影响
+					</p>
+
+				</div>
+			</div>
+		</div>
+		<button onclick="topFunction()" id="myBtn" title="回顶部">返回顶部</button>
+		 <script src="js/return_top.js"></script>
+		<p align="middle" style="font-size: 20px;">copyright &copy 碱基互补配队 </p>
+	</body>
+</html>
